@@ -1,0 +1,18 @@
+{
+ "format_version": 2,
+ "header": {
+   "description": "This addon add many variants of the most emblematic 80s French military truck: Renault TRM 2000! Addon by Francemiaou",
+   "name": "Renault TRM 2000 R",
+   "uuid":"4cd9570f-89b1-427a-968b-60476461220d",
+   "version": [1, 0, 0],
+   "min_engine_version": [1, 16, 0]
+  },
+ "modules": [
+   {
+     "description": "This addon add many variants of the most emblematic 80s French military truck: Renault TRM 2000! Addon by Francemiaou",
+     "type": "resources",
+     "uuid": "2a4d8e58-98be-4f12-bf71-28ab0a66864f",
+     "version": [1, 0, 0]
+   }
+ ]
+}

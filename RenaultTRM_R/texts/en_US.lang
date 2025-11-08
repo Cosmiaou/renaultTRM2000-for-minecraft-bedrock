@@ -1,0 +1,20 @@
+﻿## Comments can be added anywhere on a valid line by starting with '##'
+##
+## Note, trailing spaces will NOT be trimmed. If you want room between the end of the string and the start of a
+## comment on the same line, use TABs.
+accessibility.disableTTS=Text To Speech disabled
+accessibility.enableTTS=Text To Speech enabled
+
+
+item.spawn_egg.entity.renault:trm2000.name=Renault TRM 2000 camo
+item.spawn_egg.entity.renault:trm2000_2.name=Renault TRM 2000 green
+item.spawn_egg.entity.renault:trm2000_ouvert.name=Renault TRM 2000 camo open
+item.spawn_egg.entity.renault:trm2000_ouvert_vert.name=Renault TRM 2000 green open
+item.spawn_egg.entity.renault:trm2000_gendarmerie.name=Renault TRM 2000 gendarmerie
+item.spawn_egg.entity.renault:trm2000_bleu.name=Renault TRM 2000 gendarmerie blue
+item.spawn_egg.entity.renault:trm2000_un.name=Renault TRM 2000 UN peacekeeping forces
+item.spawn_egg.entity.renault:trm2000_pamela.name=Renault TRM 2000 PAMELA, SHORAD missile launcher
+item.spawn_egg.entity.renault:trm2000_pompier.name=Renault TRM 2000 firetruck
+item.spawn_egg.entity.renault:trm2000_crs.name=Renault TRM 2000 police water launcher 
+item.spawn_egg.entity.renault:trm2000_11.name=Renault TRM 2000 DRAP deployed
+item.spawn_egg.entity.renault:trm2000_12.name=Renault TRM 2000 DRAP transport

@@ -1,0 +1,106 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "renault:trm2000_12",
+      "is_spawnable": true,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "car"
+        ]
+      },
+      "minecraft:breathable": {
+        "totalSupply": 1,
+        "suffocateTime": 0
+      },
+      "minecraft:scale": {
+        "value": 1
+      },
+      "minecraft:collision_box": {
+        "width": 2.3,
+        "height": 2.9
+      },
+      "minecraft:movement": {
+        "value": 0.23
+      },
+      "minecraft:movement.basic": {},
+      "minecraft:jump.static": {},
+      "minecraft:health": {
+        "value": 30,
+        "max": 30
+      },
+      "minecraft:nameable": {},
+      "minecraft:inventory": {
+        "inventory_size": 27,
+        "container_type": "container",
+        "private": false
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1
+      },
+      "minecraft:rideable": {
+        "priority": 0,
+        "seat_count": 2,
+        "crouching_skip_interact": true,
+        "interact_text": "Drive",
+        "family_types": [
+          "player",
+          "zombie"
+        ],
+        "seats": [
+          {
+            "position": [
+              0.6,
+              1.3,
+              1.5
+            ],
+            "min_rider_count": 0,
+            "max_rider_count": 0
+          },
+          {
+            "position": [
+              -0.6,
+              1.3,
+              1.5
+            ],
+            "min_rider_count": 2,
+            "max_rider_count": 5
+          },
+          {
+            "position": [
+              -0.4,
+              1,
+              -0.5
+            ],
+            "min_rider_count": 2,
+            "max_rider_count": 5
+          },
+          {
+            "position": [
+              0,
+              1,
+              -0.5
+            ],
+            "min_rider_count": 2,
+            "max_rider_count": 5
+          },
+          {
+            "position": [
+              0.4,
+              1,
+              -0.5
+            ],
+            "min_rider_count": 2,
+            "max_rider_count": 5
+          }
+        ]
+      },
+      "minecraft:input_ground_controlled": {},
+      "minecraft:physics": {}
+    }
+  }
+}
